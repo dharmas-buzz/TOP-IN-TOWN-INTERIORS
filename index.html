@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Top In Town Interiors | Interior Designers in Anantapur</title>
+<meta name="description" content="Top In Town Interiors - Premium interior designers in Anantapur. Home, office, modular kitchen & renovation experts. Get free consultation.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Poppins',sans-serif;background:#0b0b0b;color:#fff;scroll-behavior:smooth;}
+
+header{display:flex;justify-content:space-between;align-items:center;padding:15px 5%;background:rgba(0,0,0,0.7);backdrop-filter:blur(10px);position:sticky;top:0;z-index:1000;}
+.logo{display:flex;align-items:center;gap:10px;}
+.logo img{height:50px;}
+nav a{margin:0 15px;color:#fff;text-decoration:none;font-weight:500;transition:0.3s;}
+nav a:hover{color:#ffd700;}
+
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6');background-size:cover;background-position:center;}
+.hero h1{font-size:64px;color:#ffd700;}
+.hero p{margin-top:15px;font-size:20px;color:#ddd;}
+
+.btn{margin-top:20px;padding:14px 35px;background:#ffd700;color:#000;border:none;border-radius:30px;font-weight:600;cursor:pointer;transition:0.3s;}
+.btn:hover{transform:scale(1.05);}
+
+.section{padding:80px 5%;}
+.section h2{font-size:40px;margin-bottom:30px;color:#ffd700;text-align:center;}
+
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;}
+.card{background:#111;padding:25px;border-radius:15px;transition:0.3s;border:1px solid #222;}
+.card:hover{transform:translateY(-10px);box-shadow:0 10px 30px rgba(255,215,0,0.2);}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;}
+.gallery img{width:100%;border-radius:10px;transition:0.3s;}
+.gallery img:hover{transform:scale(1.05);}
+
+.testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+.testimonial{background:#111;padding:20px;border-radius:10px;border-left:4px solid #ffd700;}
+
+.contact-box{max-width:600px;margin:auto;text-align:center;}
+.contact-box input,.contact-box textarea{width:100%;padding:12px;margin:10px 0;border:none;border-radius:8px;}
+
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:15px;border-radius:50%;font-size:20px;text-decoration:none;}
+
+.callbar{position:fixed;bottom:0;width:100%;display:flex;z-index:999;}
+.callbar a{flex:1;text-align:center;padding:15px;font-weight:600;text-decoration:none;}
+.callbar .call{background:#ffd700;color:#000;}
+.callbar .whatsappbtn{background:#25D366;color:#fff;}
+
+.footer{background:#000;padding:30px;text-align:center;color:#777;}
+
+@media(max-width:768px){.hero h1{font-size:40px;}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">
+<img src="logo.png" alt="Top In Town Interiors Logo">
+<h2>Top In Town Interiors</h2>
+</div>
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Best Interior Designers in Anantapur</h1>
+<p>100+ Happy Clients | Affordable Luxury Designs</p>
+<button class="btn" onclick="scrollToContact()">Get Free Consultation</button>
+</div>
+</section>
+
+<section class="section" id="services">
+<h2>Our Services</h2>
+<div class="services">
+<div class="card"><h3>Home Interiors</h3><p>Complete home design solutions.</p></div>
+<div class="card"><h3>Office Design</h3><p>Modern productive workspaces.</p></div>
+<div class="card"><h3>Modular Kitchen</h3><p>Elegant kitchen setups.</p></div>
+<div class="card"><h3>Renovation</h3><p>Transform old spaces.</p></div>
+</div>
+</section>
+
+<section class="section" id="portfolio">
+<h2>Our Work</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c">
+<img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf">
+</div>
+</section>
+
+<section class="section">
+<h2>Client Reviews</h2>
+<div class="testimonials">
+<div class="testimonial">★★★★★ Amazing work. Highly recommended.</div>
+<div class="testimonial">★★★★★ Very professional team.</div>
+<div class="testimonial">★★★★★ Worth every rupee.</div>
+</div>
+</section>
+
+<section class="section" id="contact">
+<h2>Get Free Quote</h2>
+<div class="contact-box">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="tel" id="phone" placeholder="Phone Number" required>
+<textarea id="msg" rows="4" placeholder="Your Requirement"></textarea>
+<button class="btn" onclick="sendWhatsApp()">Send via WhatsApp</button>
+<p style="margin-top:15px;">📞 <a href="tel:+917989559027" style="color:#ffd700">Call Now</a> | 📍 Anantapur</p>
+</div>
+</section>
+
+<a href="https://wa.me/917989559027" class="whatsapp">💬</a>
+
+<div class="callbar">
+<a href="tel:+917989559027" class="call">📞 Call Now</a>
+<a href="https://wa.me/917989559027" class="whatsappbtn">💬 WhatsApp</a>
+</div>
+
+<footer class="footer">
+<p>© 2026 Top In Town Interiors. All rights reserved.</p>
+</footer>
+
+<script>
+function scrollToContact(){document.getElementById('contact').scrollIntoView({behavior:'smooth'});}
+
+function sendWhatsApp(){
+let name=document.getElementById('name').value;
+let phone=document.getElementById('phone').value;
+let msg=document.getElementById('msg').value;
+let text=`Name: ${name}%0APhone: ${phone}%0ARequirement: ${msg}`;
+window.open(`https://wa.me/917989559027?text=${text}`,'_blank');
+}
+</script>
+
+</body>
+</html>
